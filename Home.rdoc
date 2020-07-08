@@ -1,4 +1,4 @@
-= 请求接口 ： http://www.XXXX.com/FitCookbook/home
+= 请求接口 ： /FitCookbook/home
 
 {
     "popular_recipes": {
