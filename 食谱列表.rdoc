@@ -1,5 +1,7 @@
 = 请求接口：/FitCookbook/getCookbook
 请求参数 ： recipes_type (非空)
+如：popublar、relish、random等等食谱类型
+
 
 {
     [
