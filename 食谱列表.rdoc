@@ -1,4 +1,7 @@
-[
+= 请求接口：/FitCookbook/getCookbook
+请求参数 ： recipes_type (非空)
+
+{
     [
         {
             "title": "Esay Keto Alfredo",
@@ -30,4 +33,4 @@
             ]
         }
     ]
-]
+}
