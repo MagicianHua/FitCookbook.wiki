@@ -8,6 +8,7 @@
             "title": "Esay Keto Alfredo",
             "img_url": "https://www.google.com/",
             "video_url": "https://www.google.com/",
+            "favorite": 200,
             "calories": 100,
             "prop_time": "30m",
             "cook_time": "1h20m",
