@@ -1,6 +1,7 @@
 {
     [
         {
+            “cid”: "1", //Cookbook食谱ID
             "title": "Esay Keto Alfredo",  //标题
             "img_url": "https://www.google.com/",   //图片链接（可为空，但图片与视频必须包含其一）
             "video_url": "https://www.google.com/",  //视频链接（可为空，但图片与视频必须包含其一）
