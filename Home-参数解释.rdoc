@@ -24,6 +24,7 @@
             "title": "Esay Keto Alfredo",  //标题
             "img_url": "https://www.google.com/",   //图片链接（可为空，但图片与视频必须包含其一）
             "video_url": "https://www.google.com/",  //视频链接（可为空，但图片与视频必须包含其一）
+            "favorite": 200,  //点赞或收藏数量
             "calories": 100,   //能量
             "prop_time": "30m",  //准备时间
             "cook_time": "1h20m",   //烹饪时间
