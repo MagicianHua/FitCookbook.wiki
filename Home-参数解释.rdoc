@@ -1,20 +1,24 @@
 {
     "popular_recipes": {  //最受欢迎食谱
+        "tid": "1", //类型ID
         "title": "Popular Recipes",  //标题
         "img_url": "https://www.google.com/",  //图片链接
         "type": "popular_recipes"  //食谱类型
     },
     "relish_recipes": {  //美食小吃
+        "tid": "1", //类型ID
         "title": "Relish for food", //标题
         "img_url": "https://www.google.com/",  //图片链接
         "type": "relish_recipes"  //食谱类型
     },
     "today_recipes": {  //今天最新菜谱
+        "tid": "1", //类型ID
         "title": "Today's Recipes",  //标题
         "img_url": "https://www.google.com/",  //图片链接
         "type": "today_recipes"  //食谱类型
     },
     "kitchen_stories": {  //厨房故事
+        "tid": "1", //类型ID
         "title": "Kitchen Stories",  //标题
         "img_url": "https://www.google.com/",  //图片链接
         "type": "kitchen_story" 食谱类型
@@ -84,6 +88,7 @@
     ],
     "recipes_types": [ //食谱类型、主要用于搜索（为Array集合）
         {
+            "tid": "1", //类型ID
             "title": "QUICK AND EASY SAUCES",  //食谱类型名称
             "img_url": "https://www.google.com/", //食谱类型图片链接
             "type": "quick" //食谱类型
