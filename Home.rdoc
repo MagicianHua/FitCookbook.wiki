@@ -2,21 +2,25 @@
 
 {
     "popular_recipes": {
+        "tid": "1",
         "title": "Popular Recipes",
         "img_url": "https://www.google.com/",
         "type": "popular_recipes"
     },
     "relish_recipes": {
+        "tid": "2",
         "title": "Relish for food",
         "img_url": "https://www.google.com/",
         "type": "relish_recipes"
     },
     "today_recipes": {
+        "tid": "3",
         "title": "Today's Recipes",
         "img_url": "https://www.google.com/",
         "type": "today_recipes"
     },
     "kitchen_stories": {
+        "tid": "4",
         "title": "Kitchen Stories",
         "img_url": "https://www.google.com/",
         "type": "kitchen_story"
@@ -85,6 +89,7 @@
     ],
     "recipes_types": [
         {
+            "tid": "4",
             "title": "QUICK AND EASY SAUCES",
             "img_url": "https://www.google.com/",
             "type": "quick"
