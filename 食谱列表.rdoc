@@ -8,6 +8,7 @@
         {
             “cid”: "1",
             "title": "Esay Keto Alfredo",
+            "description": "The addition of honey, oats and chocolate chunks in this recipe makes a terrific interpretation of the All-American Peanut Butter Cookie!",
             "img_url": "https://www.google.com/",
             "video_url": "https://www.google.com/",
             "star": 4.8,
