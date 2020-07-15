@@ -1,0 +1,70 @@
+[
+    {
+        "type_name": "Meal Type", //类型大类
+        "type_list": [
+            {
+                "tid": 12,
+                "title": "Desserts",  //大类二级子类
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 13,
+                "title": "Dinner",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 14,
+                "title": "Drinks",
+                "img_url": "https://www.baidu.com"
+            }
+        ]
+    },
+    {
+        "type_name": "Cooking Style",
+        "type_list": [
+            {
+                "tid": 15,
+                "title": "BBQ",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 16,
+                "title": "Quick",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 17,
+                "title": "Slow Cooker",
+                "img_url": "https://www.baidu.com"
+            }
+        ]
+    },
+    {
+        "type_name": "Ingredient",
+        "type_list": [
+            {
+                "tid": 18,
+                "title": "Beef",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 19,
+                "title": "Pasta",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 20,
+                "title": "Pork",
+                "img_url": "https://www.baidu.com"
+            }
+        ]
+    },
+    {
+        "type_name": "Dish Type",
+        "type_list": [
+            {
+                "tid": 21,
+                "title": "Breads",
+                "img_url": "https://www.baidu.com"
+            },{
+                "tid": 22,
+                "title": "Cakes",
+                "img_url": "https://www.baidu.com"
+            }
+        ]
+    }
+]
